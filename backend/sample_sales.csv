@@ -1,0 +1,301 @@
+sale_date,product_name,category_name,quantity,price,total_amount
+2026-05-14,All-Weather Backpack,Sports & Outdoors,3,55.0,165.0
+2026-01-27,Memory Foam Pillow,Home & Living,3,25.0,75.0
+2025-12-26,Non-Slip Yoga Mat,Sports & Outdoors,4,30.0,120.0
+2026-01-26,Smartphone X,Electronics,3,799.0,2397.0
+2026-04-03,Premium Cotton T-Shirt,Apparel,5,20.0,100.0
+2026-04-02,Athletic Running Shoes,Apparel,1,85.0,85.0
+2026-01-21,Ceramic Coffee Mug,Home & Living,1,12.0,12.0
+2026-01-19,LED Desk Lamp,Home & Living,5,35.0,175.0
+2026-05-08,Non-Slip Yoga Mat,Sports & Outdoors,5,30.0,150.0
+2025-12-17,Non-Slip Yoga Mat,Sports & Outdoors,5,30.0,150.0
+2026-04-06,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2026-04-23,Smartphone X,Electronics,4,799.0,3196.0
+2026-03-23,Ergonomic Office Chair,Home & Living,1,160.0,160.0
+2026-04-22,Winter Wool Jacket,Apparel,5,110.0,550.0
+2026-01-20,Ceramic Coffee Mug,Home & Living,4,12.0,48.0
+2026-03-19,Non-Slip Yoga Mat,Sports & Outdoors,1,30.0,30.0
+2025-12-25,All-Weather Backpack,Sports & Outdoors,2,55.0,110.0
+2026-01-03,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2026-01-23,Stainless Steel Water Bottle,Sports & Outdoors,3,18.0,54.0
+2026-05-11,Classic Blue Jeans,Apparel,3,45.0,135.0
+2026-02-27,Premium Cotton T-Shirt,Apparel,3,20.0,60.0
+2026-03-20,Stainless Steel Water Bottle,Sports & Outdoors,5,18.0,90.0
+2026-04-08,Ergonomic Office Chair,Home & Living,5,160.0,800.0
+2025-12-18,Smart Watch 4,Electronics,4,220.0,880.0
+2026-03-18,Athletic Running Shoes,Apparel,3,85.0,255.0
+2026-02-14,Noise-Cancelling Headphones,Electronics,4,150.0,600.0
+2025-12-29,Ceramic Coffee Mug,Home & Living,5,12.0,60.0
+2026-02-24,LED Desk Lamp,Home & Living,3,35.0,105.0
+2026-04-28,All-Weather Backpack,Sports & Outdoors,5,55.0,275.0
+2026-03-25,Smart Watch 4,Electronics,1,220.0,220.0
+2026-04-06,Non-Slip Yoga Mat,Sports & Outdoors,5,30.0,150.0
+2025-12-04,Winter Wool Jacket,Apparel,5,110.0,550.0
+2025-12-26,All-Weather Backpack,Sports & Outdoors,5,55.0,275.0
+2026-04-11,Classic Blue Jeans,Apparel,5,45.0,225.0
+2025-12-18,Winter Wool Jacket,Apparel,3,110.0,330.0
+2026-03-12,All-Weather Backpack,Sports & Outdoors,5,55.0,275.0
+2025-12-09,Premium Cotton T-Shirt,Apparel,2,20.0,40.0
+2025-12-22,Memory Foam Pillow,Home & Living,3,25.0,75.0
+2026-05-16,Non-Slip Yoga Mat,Sports & Outdoors,5,30.0,150.0
+2026-01-07,Ergonomic Office Chair,Home & Living,1,160.0,160.0
+2026-01-25,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2026-03-08,Adjustable Dumbbell Set,Sports & Outdoors,1,90.0,90.0
+2026-02-20,Athletic Running Shoes,Apparel,1,85.0,85.0
+2026-02-14,Athletic Running Shoes,Apparel,3,85.0,255.0
+2025-12-07,Noise-Cancelling Headphones,Electronics,2,150.0,300.0
+2026-04-08,Athletic Running Shoes,Apparel,5,85.0,425.0
+2026-04-22,Smart Watch 4,Electronics,3,220.0,660.0
+2025-11-29,Laptop Pro 15,Electronics,5,1200.0,6000.0
+2025-12-16,Winter Wool Jacket,Apparel,5,110.0,550.0
+2026-04-24,All-Weather Backpack,Sports & Outdoors,1,55.0,55.0
+2026-03-23,Non-Slip Yoga Mat,Sports & Outdoors,1,30.0,30.0
+2026-01-31,All-Weather Backpack,Sports & Outdoors,1,55.0,55.0
+2026-05-04,Ceramic Coffee Mug,Home & Living,3,12.0,36.0
+2026-05-20,Noise-Cancelling Headphones,Electronics,5,150.0,750.0
+2026-02-23,Smart Watch 4,Electronics,2,220.0,440.0
+2025-11-23,Memory Foam Pillow,Home & Living,3,25.0,75.0
+2026-03-25,Smart Watch 4,Electronics,3,220.0,660.0
+2026-02-23,Adjustable Dumbbell Set,Sports & Outdoors,2,90.0,180.0
+2025-12-07,Laptop Pro 15,Electronics,5,1200.0,6000.0
+2025-12-18,Stainless Steel Water Bottle,Sports & Outdoors,2,18.0,36.0
+2026-02-08,Stainless Steel Water Bottle,Sports & Outdoors,3,18.0,54.0
+2026-03-24,Ceramic Coffee Mug,Home & Living,4,12.0,48.0
+2025-12-15,Ergonomic Office Chair,Home & Living,2,160.0,320.0
+2026-01-18,Stainless Steel Water Bottle,Sports & Outdoors,2,18.0,36.0
+2025-11-23,Classic Blue Jeans,Apparel,4,45.0,180.0
+2026-01-10,Noise-Cancelling Headphones,Electronics,1,150.0,150.0
+2025-12-13,Smart Watch 4,Electronics,5,220.0,1100.0
+2025-12-31,Winter Wool Jacket,Apparel,4,110.0,440.0
+2026-04-09,Ceramic Coffee Mug,Home & Living,1,12.0,12.0
+2025-12-13,LED Desk Lamp,Home & Living,3,35.0,105.0
+2026-04-15,Memory Foam Pillow,Home & Living,4,25.0,100.0
+2026-01-31,Athletic Running Shoes,Apparel,4,85.0,340.0
+2026-01-02,Winter Wool Jacket,Apparel,3,110.0,330.0
+2026-02-07,Classic Blue Jeans,Apparel,2,45.0,90.0
+2025-12-07,Athletic Running Shoes,Apparel,3,85.0,255.0
+2025-11-28,LED Desk Lamp,Home & Living,2,35.0,70.0
+2026-04-01,Smart Watch 4,Electronics,5,220.0,1100.0
+2025-12-21,Smartphone X,Electronics,5,799.0,3995.0
+2026-05-09,Ergonomic Office Chair,Home & Living,3,160.0,480.0
+2026-01-05,LED Desk Lamp,Home & Living,5,35.0,175.0
+2025-12-29,Laptop Pro 15,Electronics,1,1200.0,1200.0
+2025-11-28,Ergonomic Office Chair,Home & Living,3,160.0,480.0
+2026-05-04,Smart Watch 4,Electronics,4,220.0,880.0
+2026-03-14,Smart Watch 4,Electronics,5,220.0,1100.0
+2026-05-04,All-Weather Backpack,Sports & Outdoors,5,55.0,275.0
+2025-12-12,Athletic Running Shoes,Apparel,2,85.0,170.0
+2026-03-22,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2026-03-15,Winter Wool Jacket,Apparel,3,110.0,330.0
+2026-03-19,Laptop Pro 15,Electronics,4,1200.0,4800.0
+2026-03-18,Smart Watch 4,Electronics,2,220.0,440.0
+2026-04-29,Winter Wool Jacket,Apparel,3,110.0,330.0
+2026-05-20,Ergonomic Office Chair,Home & Living,5,160.0,800.0
+2025-12-11,Ergonomic Office Chair,Home & Living,5,160.0,800.0
+2026-01-11,Noise-Cancelling Headphones,Electronics,5,150.0,750.0
+2025-11-27,Classic Blue Jeans,Apparel,2,45.0,90.0
+2026-03-31,Athletic Running Shoes,Apparel,5,85.0,425.0
+2026-02-07,Winter Wool Jacket,Apparel,4,110.0,440.0
+2026-04-24,Non-Slip Yoga Mat,Sports & Outdoors,3,30.0,90.0
+2026-01-23,Premium Cotton T-Shirt,Apparel,1,20.0,20.0
+2026-05-11,Athletic Running Shoes,Apparel,4,85.0,340.0
+2026-02-17,Ceramic Coffee Mug,Home & Living,5,12.0,60.0
+2026-02-14,Smart Watch 4,Electronics,5,220.0,1100.0
+2026-01-12,Premium Cotton T-Shirt,Apparel,2,20.0,40.0
+2026-01-03,Smart Watch 4,Electronics,2,220.0,440.0
+2026-02-21,Ceramic Coffee Mug,Home & Living,2,12.0,24.0
+2025-12-22,Smart Watch 4,Electronics,4,220.0,880.0
+2026-03-18,Premium Cotton T-Shirt,Apparel,3,20.0,60.0
+2026-03-13,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2026-02-10,Noise-Cancelling Headphones,Electronics,2,150.0,300.0
+2026-05-09,Athletic Running Shoes,Apparel,1,85.0,85.0
+2026-02-08,Ergonomic Office Chair,Home & Living,5,160.0,800.0
+2025-11-28,Athletic Running Shoes,Apparel,4,85.0,340.0
+2026-01-03,Memory Foam Pillow,Home & Living,1,25.0,25.0
+2025-12-17,Winter Wool Jacket,Apparel,3,110.0,330.0
+2025-11-24,Adjustable Dumbbell Set,Sports & Outdoors,1,90.0,90.0
+2026-01-15,Smart Watch 4,Electronics,4,220.0,880.0
+2026-03-16,Laptop Pro 15,Electronics,1,1200.0,1200.0
+2026-01-30,Ceramic Coffee Mug,Home & Living,3,12.0,36.0
+2026-01-03,Memory Foam Pillow,Home & Living,2,25.0,50.0
+2026-03-09,Smart Watch 4,Electronics,1,220.0,220.0
+2025-12-03,Ergonomic Office Chair,Home & Living,4,160.0,640.0
+2026-02-13,Classic Blue Jeans,Apparel,2,45.0,90.0
+2026-04-16,Smartphone X,Electronics,2,799.0,1598.0
+2026-04-29,All-Weather Backpack,Sports & Outdoors,3,55.0,165.0
+2026-02-25,LED Desk Lamp,Home & Living,3,35.0,105.0
+2026-05-21,Winter Wool Jacket,Apparel,3,110.0,330.0
+2025-12-31,Smart Watch 4,Electronics,5,220.0,1100.0
+2026-02-15,Stainless Steel Water Bottle,Sports & Outdoors,3,18.0,54.0
+2026-02-22,Winter Wool Jacket,Apparel,5,110.0,550.0
+2026-01-17,Classic Blue Jeans,Apparel,3,45.0,135.0
+2026-01-19,Classic Blue Jeans,Apparel,4,45.0,180.0
+2026-02-19,Ceramic Coffee Mug,Home & Living,3,12.0,36.0
+2026-03-21,Ceramic Coffee Mug,Home & Living,1,12.0,12.0
+2026-04-12,Noise-Cancelling Headphones,Electronics,1,150.0,150.0
+2026-02-01,Stainless Steel Water Bottle,Sports & Outdoors,1,18.0,18.0
+2026-01-03,All-Weather Backpack,Sports & Outdoors,2,55.0,110.0
+2026-02-18,Athletic Running Shoes,Apparel,2,85.0,170.0
+2026-01-19,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2026-03-31,Premium Cotton T-Shirt,Apparel,1,20.0,20.0
+2026-05-18,Classic Blue Jeans,Apparel,2,45.0,90.0
+2025-12-09,Ergonomic Office Chair,Home & Living,1,160.0,160.0
+2026-03-29,Smartphone X,Electronics,4,799.0,3196.0
+2026-04-19,Non-Slip Yoga Mat,Sports & Outdoors,1,30.0,30.0
+2026-03-14,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2026-01-05,Smartphone X,Electronics,5,799.0,3995.0
+2026-04-17,Athletic Running Shoes,Apparel,3,85.0,255.0
+2026-04-05,Memory Foam Pillow,Home & Living,1,25.0,25.0
+2025-11-24,Laptop Pro 15,Electronics,5,1200.0,6000.0
+2026-02-18,Winter Wool Jacket,Apparel,1,110.0,110.0
+2025-11-28,Memory Foam Pillow,Home & Living,5,25.0,125.0
+2026-04-19,Noise-Cancelling Headphones,Electronics,3,150.0,450.0
+2026-01-19,Stainless Steel Water Bottle,Sports & Outdoors,1,18.0,18.0
+2026-03-25,Laptop Pro 15,Electronics,1,1200.0,1200.0
+2026-02-08,Winter Wool Jacket,Apparel,3,110.0,330.0
+2026-03-09,Laptop Pro 15,Electronics,4,1200.0,4800.0
+2026-03-26,Smart Watch 4,Electronics,1,220.0,220.0
+2026-02-14,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2025-12-22,Premium Cotton T-Shirt,Apparel,1,20.0,20.0
+2025-11-24,Adjustable Dumbbell Set,Sports & Outdoors,1,90.0,90.0
+2026-04-28,Laptop Pro 15,Electronics,5,1200.0,6000.0
+2025-12-02,Stainless Steel Water Bottle,Sports & Outdoors,3,18.0,54.0
+2026-04-09,LED Desk Lamp,Home & Living,2,35.0,70.0
+2026-01-31,Stainless Steel Water Bottle,Sports & Outdoors,1,18.0,18.0
+2026-01-06,Adjustable Dumbbell Set,Sports & Outdoors,2,90.0,180.0
+2026-02-05,Memory Foam Pillow,Home & Living,1,25.0,25.0
+2026-04-12,Winter Wool Jacket,Apparel,4,110.0,440.0
+2026-04-15,All-Weather Backpack,Sports & Outdoors,5,55.0,275.0
+2026-02-13,Stainless Steel Water Bottle,Sports & Outdoors,2,18.0,36.0
+2025-12-11,Memory Foam Pillow,Home & Living,1,25.0,25.0
+2025-11-28,All-Weather Backpack,Sports & Outdoors,2,55.0,110.0
+2026-05-15,Memory Foam Pillow,Home & Living,3,25.0,75.0
+2026-01-02,Laptop Pro 15,Electronics,5,1200.0,6000.0
+2026-04-06,All-Weather Backpack,Sports & Outdoors,3,55.0,165.0
+2026-01-10,LED Desk Lamp,Home & Living,1,35.0,35.0
+2025-12-21,All-Weather Backpack,Sports & Outdoors,5,55.0,275.0
+2026-03-13,Stainless Steel Water Bottle,Sports & Outdoors,5,18.0,90.0
+2026-03-01,All-Weather Backpack,Sports & Outdoors,4,55.0,220.0
+2026-01-24,Smart Watch 4,Electronics,1,220.0,220.0
+2026-01-06,Premium Cotton T-Shirt,Apparel,4,20.0,80.0
+2026-03-18,Ceramic Coffee Mug,Home & Living,5,12.0,60.0
+2025-11-29,Noise-Cancelling Headphones,Electronics,4,150.0,600.0
+2025-12-05,Premium Cotton T-Shirt,Apparel,5,20.0,100.0
+2025-11-25,Athletic Running Shoes,Apparel,3,85.0,255.0
+2026-05-05,All-Weather Backpack,Sports & Outdoors,3,55.0,165.0
+2026-05-20,Smart Watch 4,Electronics,3,220.0,660.0
+2025-12-09,All-Weather Backpack,Sports & Outdoors,1,55.0,55.0
+2025-12-31,Premium Cotton T-Shirt,Apparel,4,20.0,80.0
+2025-12-21,Winter Wool Jacket,Apparel,5,110.0,550.0
+2026-01-07,Ergonomic Office Chair,Home & Living,3,160.0,480.0
+2026-01-18,Memory Foam Pillow,Home & Living,3,25.0,75.0
+2025-12-11,Ceramic Coffee Mug,Home & Living,4,12.0,48.0
+2026-03-24,Non-Slip Yoga Mat,Sports & Outdoors,4,30.0,120.0
+2026-03-17,Stainless Steel Water Bottle,Sports & Outdoors,4,18.0,72.0
+2026-04-19,Classic Blue Jeans,Apparel,4,45.0,180.0
+2026-01-02,All-Weather Backpack,Sports & Outdoors,1,55.0,55.0
+2026-01-27,Ceramic Coffee Mug,Home & Living,3,12.0,36.0
+2026-02-16,Athletic Running Shoes,Apparel,4,85.0,340.0
+2026-05-21,Smartphone X,Electronics,1,799.0,799.0
+2026-05-05,Smartphone X,Electronics,1,799.0,799.0
+2026-05-11,Classic Blue Jeans,Apparel,4,45.0,180.0
+2026-04-25,LED Desk Lamp,Home & Living,5,35.0,175.0
+2025-12-09,Ceramic Coffee Mug,Home & Living,5,12.0,60.0
+2026-05-05,Memory Foam Pillow,Home & Living,4,25.0,100.0
+2026-03-01,Premium Cotton T-Shirt,Apparel,5,20.0,100.0
+2025-12-01,Smart Watch 4,Electronics,1,220.0,220.0
+2026-03-25,Ceramic Coffee Mug,Home & Living,2,12.0,24.0
+2026-03-18,Ceramic Coffee Mug,Home & Living,1,12.0,12.0
+2025-12-19,Ceramic Coffee Mug,Home & Living,3,12.0,36.0
+2026-04-22,Ergonomic Office Chair,Home & Living,5,160.0,800.0
+2026-05-09,Smart Watch 4,Electronics,4,220.0,880.0
+2026-03-19,Classic Blue Jeans,Apparel,1,45.0,45.0
+2026-02-08,All-Weather Backpack,Sports & Outdoors,1,55.0,55.0
+2025-12-05,Memory Foam Pillow,Home & Living,3,25.0,75.0
+2026-05-04,Adjustable Dumbbell Set,Sports & Outdoors,4,90.0,360.0
+2026-04-30,LED Desk Lamp,Home & Living,2,35.0,70.0
+2025-12-29,Athletic Running Shoes,Apparel,5,85.0,425.0
+2026-04-26,Noise-Cancelling Headphones,Electronics,4,150.0,600.0
+2026-01-20,Noise-Cancelling Headphones,Electronics,2,150.0,300.0
+2026-02-07,Winter Wool Jacket,Apparel,5,110.0,550.0
+2026-01-23,Non-Slip Yoga Mat,Sports & Outdoors,1,30.0,30.0
+2026-02-09,Laptop Pro 15,Electronics,4,1200.0,4800.0
+2026-04-01,Premium Cotton T-Shirt,Apparel,5,20.0,100.0
+2026-02-15,Memory Foam Pillow,Home & Living,4,25.0,100.0
+2026-04-22,All-Weather Backpack,Sports & Outdoors,5,55.0,275.0
+2026-01-27,Ergonomic Office Chair,Home & Living,4,160.0,640.0
+2025-12-04,Noise-Cancelling Headphones,Electronics,4,150.0,600.0
+2026-03-24,All-Weather Backpack,Sports & Outdoors,3,55.0,165.0
+2026-03-31,All-Weather Backpack,Sports & Outdoors,2,55.0,110.0
+2026-05-17,Classic Blue Jeans,Apparel,5,45.0,225.0
+2026-04-18,Adjustable Dumbbell Set,Sports & Outdoors,1,90.0,90.0
+2026-04-21,Classic Blue Jeans,Apparel,1,45.0,45.0
+2026-03-06,Stainless Steel Water Bottle,Sports & Outdoors,4,18.0,72.0
+2026-03-18,Classic Blue Jeans,Apparel,2,45.0,90.0
+2025-11-27,Memory Foam Pillow,Home & Living,3,25.0,75.0
+2026-02-07,Memory Foam Pillow,Home & Living,2,25.0,50.0
+2025-12-06,Non-Slip Yoga Mat,Sports & Outdoors,1,30.0,30.0
+2026-01-24,LED Desk Lamp,Home & Living,2,35.0,70.0
+2026-01-25,Classic Blue Jeans,Apparel,1,45.0,45.0
+2026-01-13,Smart Watch 4,Electronics,1,220.0,220.0
+2026-01-01,Athletic Running Shoes,Apparel,5,85.0,425.0
+2026-04-06,Adjustable Dumbbell Set,Sports & Outdoors,3,90.0,270.0
+2025-12-10,Classic Blue Jeans,Apparel,4,45.0,180.0
+2025-12-09,Smartphone X,Electronics,5,799.0,3995.0
+2026-02-07,LED Desk Lamp,Home & Living,5,35.0,175.0
+2026-05-06,Smartphone X,Electronics,4,799.0,3196.0
+2025-12-28,Ergonomic Office Chair,Home & Living,3,160.0,480.0
+2026-04-17,LED Desk Lamp,Home & Living,1,35.0,35.0
+2026-02-15,Noise-Cancelling Headphones,Electronics,3,150.0,450.0
+2025-12-21,Noise-Cancelling Headphones,Electronics,2,150.0,300.0
+2026-03-28,All-Weather Backpack,Sports & Outdoors,4,55.0,220.0
+2025-12-09,Laptop Pro 15,Electronics,5,1200.0,6000.0
+2026-02-01,Ergonomic Office Chair,Home & Living,3,160.0,480.0
+2026-05-12,Adjustable Dumbbell Set,Sports & Outdoors,4,90.0,360.0
+2026-03-20,Athletic Running Shoes,Apparel,1,85.0,85.0
+2025-12-04,Memory Foam Pillow,Home & Living,1,25.0,25.0
+2025-11-23,Winter Wool Jacket,Apparel,5,110.0,550.0
+2026-04-09,Noise-Cancelling Headphones,Electronics,4,150.0,600.0
+2025-11-26,Athletic Running Shoes,Apparel,1,85.0,85.0
+2026-02-17,Adjustable Dumbbell Set,Sports & Outdoors,1,90.0,90.0
+2025-12-27,Smart Watch 4,Electronics,3,220.0,660.0
+2026-03-07,Non-Slip Yoga Mat,Sports & Outdoors,4,30.0,120.0
+2025-12-12,Smart Watch 4,Electronics,1,220.0,220.0
+2026-05-18,Adjustable Dumbbell Set,Sports & Outdoors,1,90.0,90.0
+2026-05-05,Stainless Steel Water Bottle,Sports & Outdoors,1,18.0,18.0
+2026-01-14,Winter Wool Jacket,Apparel,2,110.0,220.0
+2026-01-10,All-Weather Backpack,Sports & Outdoors,3,55.0,165.0
+2026-01-14,Ceramic Coffee Mug,Home & Living,2,12.0,24.0
+2026-01-31,Smart Watch 4,Electronics,5,220.0,1100.0
+2025-11-25,Winter Wool Jacket,Apparel,3,110.0,330.0
+2026-05-05,Classic Blue Jeans,Apparel,3,45.0,135.0
+2026-01-03,Adjustable Dumbbell Set,Sports & Outdoors,1,90.0,90.0
+2026-05-17,Adjustable Dumbbell Set,Sports & Outdoors,5,90.0,450.0
+2025-12-13,Smart Watch 4,Electronics,4,220.0,880.0
+2025-12-09,All-Weather Backpack,Sports & Outdoors,3,55.0,165.0
+2026-04-12,Smart Watch 4,Electronics,2,220.0,440.0
+2026-02-24,Smartphone X,Electronics,4,799.0,3196.0
+2026-03-10,LED Desk Lamp,Home & Living,4,35.0,140.0
+2026-01-16,Stainless Steel Water Bottle,Sports & Outdoors,4,18.0,72.0
+2026-02-13,Ergonomic Office Chair,Home & Living,5,160.0,800.0
+2026-01-13,Non-Slip Yoga Mat,Sports & Outdoors,5,30.0,150.0
+2025-11-26,All-Weather Backpack,Sports & Outdoors,4,55.0,220.0
+2026-03-04,Noise-Cancelling Headphones,Electronics,2,150.0,300.0
+2026-02-28,Athletic Running Shoes,Apparel,2,85.0,170.0
+2026-05-09,Premium Cotton T-Shirt,Apparel,1,20.0,20.0
+2026-01-30,Premium Cotton T-Shirt,Apparel,3,20.0,60.0
+2026-01-28,Laptop Pro 15,Electronics,1,1200.0,1200.0
+2025-12-04,Smartphone X,Electronics,4,799.0,3196.0
+2026-03-28,Ceramic Coffee Mug,Home & Living,3,12.0,36.0
+2026-02-25,Classic Blue Jeans,Apparel,4,45.0,180.0
+2025-11-30,Classic Blue Jeans,Apparel,2,45.0,90.0
+2026-02-08,Non-Slip Yoga Mat,Sports & Outdoors,4,30.0,120.0
+2026-01-13,Memory Foam Pillow,Home & Living,4,25.0,100.0
+2025-11-26,LED Desk Lamp,Home & Living,1,35.0,35.0
+2026-04-18,Winter Wool Jacket,Apparel,2,110.0,220.0
+2026-05-03,Laptop Pro 15,Electronics,3,1200.0,3600.0
+2025-12-10,Classic Blue Jeans,Apparel,1,45.0,45.0
+2026-03-06,Ergonomic Office Chair,Home & Living,3,160.0,480.0
+2025-12-30,Memory Foam Pillow,Home & Living,4,25.0,100.0
+2026-03-01,Ergonomic Office Chair,Home & Living,1,160.0,160.0
+2026-01-02,Athletic Running Shoes,Apparel,2,85.0,170.0

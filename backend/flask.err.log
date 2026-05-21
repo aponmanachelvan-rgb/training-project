@@ -1,0 +1,29 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.8.146:5000
+Press CTRL+C to quit
+127.0.0.1 - - [21/May/2026 14:16:42] "GET /api/summary HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:17:39] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:17:41] "GET /api/summary?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:17:43] "GET /api/sales-trend?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:17:45] "GET /api/top-products?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:17:47] "GET /api/categories?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:18:49] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:18:51] "GET /api/sales?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:19:02] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:19:04] "GET /api/products HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:19:45] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:19:47] "GET /api/products HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:19:49] "POST /api/sales HTTP/1.1" 201 -
+127.0.0.1 - - [21/May/2026 14:27:49] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:27:51] "GET /api/summary?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:27:53] "GET /api/sales-trend?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:27:55] "GET /api/top-products?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:27:57] "GET /api/categories?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:28:17] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:28:19] "GET /api/sales?start_date=2025-11-22&end_date=2026-05-21&category_id=all HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:28:37] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:28:39] "GET /api/sales?start_date=2025-11-22&end_date=2026-05-21&category_id=1 HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:28:45] "GET /api/filters/categories HTTP/1.1" 200 -
+127.0.0.1 - - [21/May/2026 14:28:47] "GET /api/products HTTP/1.1" 200 -
